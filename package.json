@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "dev": "npm --prefix qrcode run dev",
+    "start": "npm --prefix qrcode run dev"
+  },
+  "dependencies": {
+    "html5-qrcode": "^2.3.8",
+    "qrcode": "^1.5.4",
+    "react-qr-reader": "^3.0.0-beta-1"
+  }
+}
